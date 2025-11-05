@@ -42,8 +42,6 @@ Users should be able to:
 - Node & Express: the app has its own server, built using Express
 - MVC Pattern: the app uses the Model View Controller (MVC) programming design pattern
 - Supabase/PostgreSQL: the app persists data via a relational database
-- Mongoose: to model and query data in MongoDB through Node
-- Tailwind.css: The app is efficiently well-designed and considers user experience and usability
 - Postman: to test server requests
 - Dotenv: to load environment variables from .env file
 - Vite: for a fast modern development environment

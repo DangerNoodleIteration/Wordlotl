@@ -1,16 +1,20 @@
-import dotenv from 'dotenv';
-dotenv.config();
+import '../db/supabaseClient.js';
+// import dotenv from 'dotenv';
+// import 'dotenv/config';
+// dotenv.config({ path: '../../.env' });
 import { Pool } from 'pg';
 
-const PG_URI = process.env.LOCAL_PG_URI;
+console.log('process.env', process.env.PG_URI);
+
+const PG_URI = process.env.PG_URI;
 
 if (!PG_URI) {
-  throw new Error('❌ LOCAL_PG_URI not found in environment variables');
+  throw new Error('❌ PG_URI not found in environment variables');
 }
 
 const pool = new Pool({ connectionString: PG_URI });
 
-export default {
+export const db = {
   query: (text, params, callback) => {
     console.log('📋 executed query', text);
     return pool.query(text, params, callback);
