@@ -113,8 +113,8 @@ button:focus-visible {
 }
 
 .gridContainer {
-  background: url('../public/image-top-right-removebg.png') top right no-repeat,
-    url('../public/image-bottom-left-removebg.png') bottom left no-repeat;
+  background: url('/image-top-right-removebg.png') top right no-repeat,
+    url('/image-bottom-left-removebg.png') bottom left no-repeat;
   background-size: 100px 115px, 110px 100px;
 }
 
