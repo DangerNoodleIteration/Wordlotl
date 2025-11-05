@@ -1,4 +1,4 @@
-import db from '../model/wordModel.js';
+import { db } from '../model/wordModel.js';
 
 const wordController = {};
 
